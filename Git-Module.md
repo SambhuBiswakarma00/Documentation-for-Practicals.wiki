@@ -73,8 +73,19 @@ Just follow the gitflow architecture where a sub branch from master acts as main
 
 
 
-# **Assignment 5**
+# **Case Study 1**
 
 **Steps :**
 
 Here also follow the gitflow as mentioned in assignment 5.
+
+
+
+
+# **Case Study 2**
+
+**Steps :**
+
+1. Do as mentioned in the problem statement.
+2. To resolve the merge conflict, resolved the conflict manually using any text editor.
+3. After you are done with the final changes, stage the changes and commit them.
