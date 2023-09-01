@@ -67,4 +67,14 @@
 
 **Steps :**
 
-1. Just follow the gitflow architecture where a sub branch from master acts as main branch for other banches like feature, hotfix, release. Everythings done in other branhces are first merged to develop branche(which act as primary branch for other branches). And then develop branch is merged to master. Only develop branch can interact with master and no other branches can directly connect with master/main.
+Just follow the gitflow architecture where a sub branch from master acts as main branch for other banches like feature, hotfix, release. Everythings done in other branhces are first merged to develop branche(which act as primary branch for other branches). And then develop branch is merged to master. Only develop branch can interact with master and no other branches can directly connect with master/main.
+
+
+
+
+
+# **Assignment 5**
+
+**Steps :**
+
+Here also follow the gitflow as mentioned in assignment 5.
