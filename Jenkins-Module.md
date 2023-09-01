@@ -1,4 +1,4 @@
-## Setting up Jenkins on local system
+# Setting up Jenkins on local system
 
 **Pre-requisite**
 **Java**
