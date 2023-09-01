@@ -27,3 +27,6 @@
 
 1. Create two ec2 instances on aws.
 2. Installed java on these worker servers( as worker/slave server only needs java to run jenkins jobs).
+3. Establish passwordless authentication between jenkins master node and these two slave nodes by copying master's ssh public key to authorize keys in slave nodes.
+4. While building the job i was getting error while tying to pull codes from github to worker nodes, resolved this by again setting ssh authentication between worker nodes and github.
+5. Job was successful.
