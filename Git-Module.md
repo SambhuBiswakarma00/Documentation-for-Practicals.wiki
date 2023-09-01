@@ -48,7 +48,7 @@
 
 
 
-# **Assignment 3**
+# **Assignment 4**
 
 **Steps :**
 
@@ -59,4 +59,12 @@
 5. Update branch public1 and public2 with private with "git merge".
 6. Merge master with private.
 7. Merge private with all the other branches( can do git rebase to incorporate the changes made in master).
-6. 
+
+
+
+
+# **Assignment 5**
+
+**Steps :**
+
+1. Just follow the gitflow architecture where a sub branch from master acts as main branch for other banches like feature, hotfix, release. Everythings done in other branhces are first merged to develop branche(which act as primary branch for other branches). And then develop branch is merged to master. Only develop branch can interact with master and no other branches can directly connect with master/main.
