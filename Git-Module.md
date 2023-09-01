@@ -7,7 +7,7 @@
 
 # **Assignment 1**
 
-**Steps : **
+** Steps : **
 
 1. Create a folder and do git init to initialize the dir.
 2. Add remote repo to local repo using "git add remote" command.( If you clone the repo instead of "git init", you don't need to add remote as its already added.)
