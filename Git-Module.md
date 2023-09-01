@@ -13,3 +13,8 @@
 2. Add remote repo to local repo using "git add remote" command.( If you clone the repo instead of "git init", you don't need to add remote as its already added.)
 3. Create the files mentioned.
 4. Stage with "git add <filename>" and commit with "git commit -m <message>" and push it to remote repo with "git push" commands.
+
+
+# **Assignment 2**
+
+**Steps :**
