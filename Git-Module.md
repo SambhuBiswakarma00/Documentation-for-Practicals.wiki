@@ -18,3 +18,10 @@
 # **Assignment 2**
 
 **Steps :**
+
+1. Create mentioned files in master branch.
+2. Create 3 branches as metioned.
+3. Create files in develop branch as mentioned.
+4. Do not stage(git add) or commit(git commit), just stash it with "git stash" command.
+5. Switch to feature branch, create files, stage and commit.
+6. Switch to develop branch and unstash the previously stashed state of the branch with "git stash pop" command.
