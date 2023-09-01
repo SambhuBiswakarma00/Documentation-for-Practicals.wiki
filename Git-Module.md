@@ -1,3 +1,6 @@
 # **Assignment 1**
 
-**Steps**
+**Steps : **
+
+* 1. Create a folder and do git init to initialize the dir.
+* 2. 
