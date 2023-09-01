@@ -15,6 +15,12 @@
 4. Stage with "git add <filename>" and commit with "git commit -m <message>" and push it to remote repo with "git push" commands.
 
 
+
+
+
+
+
+
 # **Assignment 2**
 
 **Steps :**
@@ -25,3 +31,7 @@
 4. Do not stage(git add) or commit(git commit), just stash it with "git stash" command.
 5. Switch to feature branch, create files, stage and commit.
 6. Switch to develop branch and unstash the previously stashed state of the branch with "git stash pop" command.
+
+# **Assignment 2**
+
+**Steps :**
