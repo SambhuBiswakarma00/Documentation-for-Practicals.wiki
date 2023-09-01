@@ -1,6 +1,6 @@
-**Setting up Jenkins on local system**
+## Setting up Jenkins on local system
 
-### Pre-requisite
+**Pre-requisite**
 **Java**
 1. Install jave "apt install openjdk-11-jdk".
 2. Configure the jave home dir with 
