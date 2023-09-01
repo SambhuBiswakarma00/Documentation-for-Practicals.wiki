@@ -37,9 +37,26 @@
 # **Assignment 3**
 
 **Steps :**
+
 1. Create branches as mentioned.
 2. Create, stage and commit main.txt in main branch.
 3. Create respective files in the respective branches as mentioned.
 4. Push all these branches to github with "git push" command.
 5. Delete the branch on local repo with "git branch -D <branchname>" command.
-6. Delete the remote branch from terminal using "git push origin --delete <branch>"
+6. Delete the remote branch from terminal using "git push origin --delete <branch>".
+
+
+
+
+# **Assignment 3**
+
+**Steps :**
+
+1. Create main.txt in main branch.
+2. Create branches as mentioned.
+3. Put respective file in respective branches.
+4. Merge master with public1 and pulic2 as mentioned.
+5. Update branch public1 and public2 with private with "git merge".
+6. Merge master with private.
+7. Merge private with all the other branches( can do git rebase to incorporate the changes made in master).
+6. 
