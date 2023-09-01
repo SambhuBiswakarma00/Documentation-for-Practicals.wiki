@@ -3,6 +3,9 @@
 * Generate ssh key on your local system
 * Add the key to agent
 * also add the public key to github account
+* Add remote if you are initializing git locally, but if you are cloning remote repo then remote will automatically be added.
+
+
 
 
 # **Assignment 1**
@@ -13,10 +16,6 @@
 2. Add remote repo to local repo using "git add remote" command.( If you clone the repo instead of "git init", you don't need to add remote as its already added.)
 3. Create the files mentioned.
 4. Stage with "git add <filename>" and commit with "git commit -m <message>" and push it to remote repo with "git push" commands.
-
-
-
-
 
 
 
@@ -32,6 +31,15 @@
 5. Switch to feature branch, create files, stage and commit.
 6. Switch to develop branch and unstash the previously stashed state of the branch with "git stash pop" command.
 
-# **Assignment 2**
+
+
+
+# **Assignment 3**
 
 **Steps :**
+1. Create branches as mentioned.
+2. Create, stage and commit main.txt in main branch.
+3. Create respective files in the respective branches as mentioned.
+4. Push all these branches to github with "git push" command.
+5. Delete the branch on local repo with "git branch -D <branchname>" command.
+6. Delete the remote branch from terminal using "git push origin --delete <branch>"
