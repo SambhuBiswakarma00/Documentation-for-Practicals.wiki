@@ -15,3 +15,13 @@ sudo apt install docker.io
 
 # Assignment 2
 **Steps:**
+1. sudo docker commit <container_id> <new_image_name> // to save custom image from running container
+2. Done as mentioned in problem statement.
+
+
+# Assignment 3
+**Steps:**
+1. Create account on dockerhub
+2. login to docker with the "sudo docker login" command using the dockerhub credentials
+3. tag the image  with following format "sudo docker tag <old_img> <username/repo:tag>"
+4. sudo docker push <new_image>
