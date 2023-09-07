@@ -25,3 +25,12 @@ sudo apt install docker.io
 2. login to docker with the "sudo docker login" command using the dockerhub credentials
 3. tag the image  with following format "sudo docker tag <old_img> <username/repo:tag>"
 4. sudo docker push <new_image>
+5. After this done as mentioned in problem statement
+
+
+# Assignment 4
+**Steps**
+1. Create Dockerfile with following content
+* FROM ubuntu
+* RUN apt update && apt install -y apache2
+* CMD [ "apache2ctl", "-D", "FOREGROUND" ]
