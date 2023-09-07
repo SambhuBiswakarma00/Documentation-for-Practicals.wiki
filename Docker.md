@@ -54,6 +54,7 @@ We can use "service apache start" command as well but we will have to add "tail 
 **Steps:**
 1. create custom index.html file
 2. Docker file as below
+
    `FROM ubuntu`
 
    `RUN apt update && apt install -y apache2`
