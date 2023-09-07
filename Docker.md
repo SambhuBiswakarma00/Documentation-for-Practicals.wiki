@@ -64,3 +64,12 @@ We can use "service apache start" command as well but we will have to add "tail 
    `COPY index.html /var/www/html`
 
    `CMD [ "apache2ctl", "-D", "FOREGROUND" ]`
+
+
+
+
+# Case Study
+**Steps:**
+1. Follow the steps in assignment 5 to create docker image with custom files
+2. push the image to docker hub
+3. run the conainer with that image
