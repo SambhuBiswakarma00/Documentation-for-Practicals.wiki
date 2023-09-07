@@ -43,3 +43,13 @@
 2. Create test job with git push as trigger restrict it to run on worker node1/test node.
 3. Created github webhook using the ngrok for generating payload url for webhook.
 4. Once the test job was successful. Create prod job which was triggered once the test job was build successfully.Set it to run on prod node.
+
+
+
+# **Case Study**
+
+**Steps :**
+
+1. Create master and develop branch.
+2. Create a build job which will be trigerred by github webhook once commit is made to develop branch. Use ngrok url for local jenkins server for payload url for webhook.
+3. Create buil and publish job which will be trigerred by the gihub webhook when commit is made on master branch. Use ngrok url for webhook payload url.
