@@ -48,3 +48,18 @@ We can use "service apache start" command as well but we will have to add "tail 
   
   `CMD service apache2 start && tail -f /dev/null`
 
+
+
+# Assignment 5
+**Steps:**
+1. create custom index.html file
+2. Docker file as below
+   `FROM ubuntu`
+
+   `RUN apt update && apt install -y apache2`
+
+   `RUN rm /var/www/html/index.html`
+
+   `COPY index.html /var/www/html`
+
+   `CMD [ "apache2ctl", "-D", "FOREGROUND" ]`
