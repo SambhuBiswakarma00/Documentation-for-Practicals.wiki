@@ -33,5 +33,8 @@ sudo apt install docker.io
 1. Create Dockerfile with following content
 
    `FROM ubuntu `
+
    `RUN apt update && apt install -y apache2 `
+
    `CMD [ "apache2ctl", "-D", "FOREGROUND" ]`
+2. Here are using "apache2ctl -D FOREGROUND" command instead of "service apache2 start" to run the apache2 server in foreground and not in background because if we run it in background then the container will stop immediately after starting as there is not foreground process to keep it running as our apache2 will run in background with "service apache2 start" command.
