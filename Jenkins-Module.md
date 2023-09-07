@@ -1,4 +1,4 @@
-## Setting up Jenkins on local system
+# Setting up Jenkins on local system
 
 1. Install java.
 2. Configure the JAVA_HOME.
