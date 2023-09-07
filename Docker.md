@@ -32,5 +32,6 @@ sudo apt install docker.io
 **Steps**
 1. Create Dockerfile with following content
    `FROM ubuntu `
+
    `RUN apt update && apt install -y apache2 `
    `CMD [ "apache2ctl", "-D", "FOREGROUND" ]`
