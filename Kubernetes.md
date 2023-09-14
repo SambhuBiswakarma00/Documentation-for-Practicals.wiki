@@ -5,4 +5,5 @@
 
 # Assignment 1 
 
-1. 
+1. Tried creating k cluster for 3 nodes using minikube mulitnode addon but not able to do it(mabye i was using ubuntu 2022 and it seems to have some problem). Also tried with ec2 with t2.micro instance but got error because of the insufficent cpus. Instance had 1 cpu but minikube required 2 cpus under free tier. Will try with kubeadm later.
+
