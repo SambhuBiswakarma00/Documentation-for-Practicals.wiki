@@ -10,3 +10,5 @@
 
 `kubectl create deployment my-nginx --replicas=3 --image=nginx`
 
+You can create a deployment using yml also.
+
