@@ -6,6 +6,7 @@ Setup the terraform and also setup the atumatic authentication between aws and t
 
 # Assignment 2
 1. You can assign elastic ip with different methods;
-   a. Directly using the attribute [associate_public_ip_address = true] in instance block
-   b. Creating dedicated "eip" resource and attaching it with an instance in this block itself.
-   c. Creating general "eip" resource and later linking it with the desired instance.
+
+   * a. Directly using the attribute [associate_public_ip_address = true] in instance block
+*    b. Creating dedicated "eip" resource and attaching it with an instance in this block itself.
+*    c. Creating general "eip" resource and later linking it with the desired instance.
