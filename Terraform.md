@@ -16,7 +16,7 @@ Setup the terraform and also setup the atumatic authentication between aws and t
 2. Or you can use one primary provider and inside each instance block you can implicitly use different provider.
 
 # Assignment 4
-
+You can follow the steps in assignment 5
 
 
 # Assignment 5
