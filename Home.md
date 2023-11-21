@@ -1,1 +1,1 @@
-Welcome to the Documentation-for-Practicals wiki!
+Welcome to the Documentation for DevOps Assignments.
